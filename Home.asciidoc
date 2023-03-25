@@ -1,3 +1,2 @@
-# Main
 Welcome to the Sketch API wiki! 
 This wiki is not finished yet. 
