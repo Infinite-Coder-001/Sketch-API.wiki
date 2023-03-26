@@ -45,3 +45,35 @@ After you import the library, you will be able to use 4 API function:
  - `SketchAPIForks(id, callback);` - loads forks of a program
  - `SketchAPIFeedbacks(id, callback);` - loads feedbacks of a program (limited to 300, without comments)
  - `SketchAPIQuestions(id, callback);` - loads questions and 1 best answer about a program (limited to 300 questions)
+
+
+## SketchAPIMain
+### Arguments
+ - `id` - ID of the program, that will be accessed
+ - `callback` - function, that will be called after all data is loaded. The function will be called with an argument -> the API output
+### Output
+An example of API output: 
+```
+{
+    'title': 'My awesome program', 
+    'author': {
+        'nickname': 'My nickname', 
+        'link': 'https://www.khanacademy.org/profile/my-username/', 
+    }, 
+    'size': {
+        'width': 600, 
+        'height': 400, 
+    }, 
+    'link': 'https://www.khanacademy.org/computer-programming/my-awesome-program/1234567890123456', 
+    'img': 'https://www.khanacademy.org/computer-programming/my-awesome-program/1234567890123456/5121620907966464.png', 
+    'created': '2023-03-10T20:31:20.379627Z', 
+    'flags': {
+        'flags': null, 
+        'flaggedBy': null
+    },
+    'type': 'webpage', 
+    'code': '&lt;DOCTYPE html>\n&lt;html>\n&lt;/html>', 
+    'voteCount': 32, 
+    'forkCount': 4, 
+}
+```
