@@ -15,8 +15,6 @@ After you do that, you will be able to access the program (it might take up to 1
 
 # Importing the library
 To import the library, put `<script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>` to the `<head>` of your HTML page. Then, add a `<script>` tag to the `<body>`. You can use the API in the `<script>`. See this example: 
-
-## Example 1 - loading code of another program
 ```
 <!DOCTYPE html>
 <html>
@@ -76,4 +74,24 @@ An example of API output:
     'voteCount': 32, 
     'forkCount': 4, 
 }
+```
+### Example code
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Nová webová stránka</title>
+        <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
+    </head>
+    <body>
+        <p id = "demo"></p>
+        <script>
+            function cb(data) {
+                document.getElementById("demo").innerHTML = JSON.stringify(data);
+            }
+            SketchAPIMain(5234045946740736, cb);
+        </script>
+    </body>
+</html>
 ```
