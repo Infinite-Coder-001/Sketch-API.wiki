@@ -149,7 +149,7 @@ An example of API output:
 </html>
 ```
 
-## SketchAPIFeedbakcs
+## SketchAPIFeedbacks
 ### Arguments
  - `id` - ID of the program, that will be accessed
  - `callback` - function, that will be called after all data is loaded. The function will be called with an argument -> the API output
@@ -207,6 +207,97 @@ An example of API output:
                 document.getElementById("demo").innerHTML = JSON.stringify(data);
             }
             SketchAPIFeedbacks(5234045946740736, cb);
+        </script>
+    </body>
+</html>
+```
+
+## SketchAPIQuestions
+### Arguments
+ - `id` - ID of the program, that will be accessed
+ - `callback` - function, that will be called after all data is loaded. The function will be called with an argument -> the API output
+### Output
+An example of API output: 
+```
+[
+    {
+        'content': 'So the Hotlist API gets the programs from the hot list, and the Sketch API gets the program by its id?\nOn another note, are you ever going to unify all of these APIs into one grand post-KA API?',
+        'author': {
+           'nickname': 'Archbirdplus',
+           'link': 'https://www.khanacademy.org/profile/kaid_142152517100107888031317',
+           'avatar': 'https://www.khanacademy.org/images/avatars/svg/cs-hopper-jumping.svg'
+        },
+        'posted': '2023-03-26T06:33:34.271327Z',
+        'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlckRhdGEiHWthaWRfMTQyMTUyNTE3MTAwMTA3ODg4MDMxMzE3DAsSCEZlZWRiYWNrGICA09iwtt4IDA',
+        'flags': {
+            'flags': null,
+            'flaggedBy': null
+        },
+        'voteCount': 2,
+        'answer': {
+            'content': 'Yes, exactly. \nInteresting idea. I'll think about it.',
+            'author': {
+                'nickname': 'Infinite coder',
+                'link': 'https://www.khanacademy.org/profile/kaid_643015938786727315236008',
+                'avatar': 'https://www.khanacademy.org/images/avatars/svg/blobby-green.svg'
+            },
+            'posted': '2023-03-26T09:32:00.382082Z',
+            'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlckRhdGEiHWthaWRfNjQzMDE1OTM4Nzg2NzI3MzE1MjM2MDA4DAsSCEZlZWRiYWNrGICA07j0xqIKDA',
+            'flags': {
+                'flags': null,
+                'flaggedBy': null
+            },
+            'voteCount': 1
+        }
+    }, 
+    {
+        'content': 'What?',
+        'author': {
+           'nickname': 'What',
+           'link': 'https://www.khanacademy.org/profile/kaid_142152517100107888031318',
+           'avatar': 'https://www.khanacademy.org/images/avatars/svg/cs-hopper-jumping.svg'
+        },
+        'posted': '2012-03-26T06:33:34.271327Z',
+        'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlcKFfdGEiHWthaWRfMTQyMTUyNTE3MTAwMTA3ODg4MDMxMzE3DAsSCEZlZWRiYWNrGICA09iwtt4IDA',
+        'flags': {
+            'flags': null,
+            'flaggedBy': null
+        },
+        'voteCount': 1,
+        'answer': {
+            'content': 'What do you mean? ',
+            'author': {
+                'nickname': 'idk',
+                'link': 'https://www.khanacademy.org/profile/kaid_64301593136527315236008',
+                'avatar': 'https://www.khanacademy.org/images/avatars/svg/blobby-green.svg'
+            },
+            'posted': '2012-03-26T09:32:00.382082Z',
+            'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlckRhdGEiHWthaWRfNjQzMDE1OTM4Nzg2NzI3MzE1MjM2MDA4DAsSCEZlZWRiYWNrGICA07j0xqIKDA',
+            'flags': {
+                'flags': null,
+                'flaggedBy': null
+            },
+            'voteCount': 1
+        }
+    }
+], 
+```
+### Example code
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>New webpage</title>
+        <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
+    </head>
+    <body>
+        <p id = "demo"></p>
+        <script>
+            function cb(data) {
+                document.getElementById("demo").innerHTML = JSON.stringify(data);
+            }
+            SketchAPIQuestions(5783330047180800, cb);
         </script>
     </body>
 </html>
