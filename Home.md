@@ -148,3 +148,66 @@ An example of API output:
     </body>
 </html>
 ```
+
+## SketchAPIFeedbakcs
+### Arguments
+ - `id` - ID of the program, that will be accessed
+ - `callback` - function, that will be called after all data is loaded. The function will be called with an argument -> the API output
+### Output
+An example of API output: 
+```
+[
+    {
+        'content': '>>> *SUBSCRIBE TO NEW APIS* <<<\nPost a single period here to subscribe for new APIs and new versions of this API. If you want to completely subscribe to all my programs, go to my subpage: \nhttps://www.khanacademy.org/computer-programming/my-subpage/6251203022864384', 
+        'author': {
+            'nickname': 'Infinite coder', 
+            'link': 'https://www.khanacademy.org/profile/kaid_643015938786727315236008', 
+            'avatar': 'https://www.khanacademy.org/images/avatars/svg/blobby-green.svg'
+        }, 
+        'posted': '2023-03-10T20:52:08.523591Z', 
+        'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlckRhdGEiHWthaWRfNjQzMDE1OTM4Nzg2NzI3MzE1MjM2MDA4DAsSCEZlZWRiYWNrGICAk_2r4poIDA', 
+        'flags': {
+            'flags': null, 
+            'flaggedBy': null
+        }, 
+        'replyCount': 2, 
+        'voteCount': 7
+    }, 
+    {
+        'content': 'Hello world :)', 
+        'author': {
+            'nickname': 'Hello', 
+            'link': 'https://www.khanacademy.org/profile/kaid_164513165446465165165945', 
+            'avatar': 'https://www.khanacademy.org/images/avatars/svg/blobby-green.svg'
+        }, 
+        'posted': '2020-01-23T19:53:05.523591Z', 
+        'expandKey': 'ag5zfmtoYW4tYWNhZGVteXJACxIIVXNlckRhFshlSdocFSjlcoFs2NzI3MzE1MjM2MDA4DAsSCEZlZWRiYWNrGICAk_2r4poIDA', 
+        'flags': {
+            'flags': null, 
+            'flaggedBy': null
+        }, 
+        'replyCount': 1, 
+        'voteCount': 2
+    }, 
+], 
+```
+### Example code
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>New webpage</title>
+        <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
+    </head>
+    <body>
+        <p id = "demo"></p>
+        <script>
+            function cb(data) {
+                document.getElementById("demo").innerHTML = JSON.stringify(data);
+            }
+            SketchAPIFeedbacks(5234045946740736, cb);
+        </script>
+    </body>
+</html>
+```
