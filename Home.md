@@ -95,3 +95,35 @@ An example of API output:
     </body>
 </html>
 ```
+
+## SketchAPIForks
+### Arguments
+ - `id` - ID of the program, that will be accessed
+ - `callback` - function, that will be called after all data is loaded. The function will be called with an argument -> the API output
+### Output
+An example of API output: 
+```
+[
+    {"title":"Spin-off of \"Hotlist API\"","author":{"nickname":"⛈silverthunder77✔⛈","link":"https://www.khanacademy.org/profile/kaid_777697415347663050222247"},"link":"https://www.khanacademy.org/computer-programming/spin-off-of-hotlist-api/4845221273976832","img":"https://www.khanacademy.org/computer-programming/spin-off-of-hotlist-api/4845221273976832/4740037625561088.png","voteCount":1,"forkCount":0},
+], 
+```
+### Example code
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Nová webová stránka</title>
+        <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
+    </head>
+    <body>
+        <p id = "demo"></p>
+        <script>
+            function cb(data) {
+                document.getElementById("demo").innerHTML = JSON.stringify(data);
+            }
+            SketchAPIMain(5234045946740736, cb);
+        </script>
+    </body>
+</html>
+```
