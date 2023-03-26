@@ -81,7 +81,7 @@ An example of API output:
 <html>
     <head>
         <meta charset="utf-8">
-        <title>Nová webová stránka</title>
+        <title>New webpage</title>
         <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
     </head>
     <body>
@@ -104,7 +104,28 @@ An example of API output:
 An example of API output: 
 ```
 [
-    {"title":"Spin-off of \"Hotlist API\"","author":{"nickname":"⛈silverthunder77✔⛈","link":"https://www.khanacademy.org/profile/kaid_777697415347663050222247"},"link":"https://www.khanacademy.org/computer-programming/spin-off-of-hotlist-api/4845221273976832","img":"https://www.khanacademy.org/computer-programming/spin-off-of-hotlist-api/4845221273976832/4740037625561088.png","voteCount":1,"forkCount":0},
+    {
+        'title': 'Spin-off of \"My awesome program\"', 
+        'author': {
+            'nickname': 'Spin-off maker', 
+            'link': 'https://www.khanacademy.org/profile/kaid_1365431327663050222247'
+        }, 
+        'link': 'https://www.khanacademy.org/computer-programming/spin-off-of-my-awesome-program/465121649751322312', 
+        'img': 'https://www.khanacademy.org/computer-programming/spin-off-of-my-awesome-program/465121649751322312/4740037625561088.png', 
+        'voteCount': 3, 
+        'forkCount': 0
+    },
+    {
+        'title': 'Spin-off of \"My awesome program\" LOL', 
+        'author': {
+            'nickname': 'Nobody', 
+            'link': 'https://www.khanacademy.org/profile/kaid_1321646432164942347'
+        }, 
+        'link': 'https://www.khanacademy.org/computer-programming/spin-off-of-my-awesome-program-lol/465121649751322542', 
+        'img': 'https://www.khanacademy.org/computer-programming/spin-off-of-my-awesome-program-lol/465121649751322542/4740037625561088.png', 
+        'voteCount': 1, 
+        'forkCount': 0
+    },
 ], 
 ```
 ### Example code
@@ -113,7 +134,7 @@ An example of API output:
 <html>
     <head>
         <meta charset="utf-8">
-        <title>Nová webová stránka</title>
+        <title>New webpage</title>
         <script src = "https://cdn.jsdelivr.net/gh/Infinite-Coder-001/Sketch-API@1/main.js"></script>
     </head>
     <body>
@@ -122,7 +143,7 @@ An example of API output:
             function cb(data) {
                 document.getElementById("demo").innerHTML = JSON.stringify(data);
             }
-            SketchAPIMain(5234045946740736, cb);
+            SketchAPIForks(5234045946740736, cb);
         </script>
     </body>
 </html>
